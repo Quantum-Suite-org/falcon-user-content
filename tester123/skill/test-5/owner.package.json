@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "uid": "tester123.test-5",
+  "owner": "tester123",
+  "name": "test-5",
+  "kind": "skill",
+  "title": "test",
+  "description": "test",
+  "version": "1.0.0",
+  "categories": [
+    "test"
+  ],
+  "source": {
+    "type": "upload"
+  },
+  "verification": {
+    "method": null
+  },
+  "security": {
+    "scan": "pending"
+  },
+  "published_at": "2026-11-28T09:55:55.948Z",
+  "last_verified_at": "2026-11-28T10:33:20.695Z",
+  "status": "listed"
+}
